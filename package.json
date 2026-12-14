@@ -1,0 +1,25 @@
+{
+  "name": "yas-backup-integrity",
+  "version": "0.1.0",
+  "description": "Offline SHA-256 manifests for backup files",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": "./src/backup-checksum.js",
+  "bin": {
+    "yas-backup-integrity": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "docs",
+    "CONTRIBUTING.md"
+  ]
+}

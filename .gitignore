@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+*.bak
+*.sqlite
+*.sqlite3
+*.db
+*.sha256.json
+*.pem
+*.key
+*.keystore
+*.p12
+*.cms
+coverage/
